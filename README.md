@@ -11,6 +11,5 @@ Personal GIS portfolio for Slone Early, hosted on GitHub Pages. Mee Menu theme.
 Every unfinished spot is highlighted yellow on the page. Search `index.html` for `class="fill"`:
 - Screwworm: what I found, and what I would do differently
 - INTA: what I would do differently
-- Goblin Stole My Credit Card: meta line and description (or remove the game and its tile)
 
 When none are left, delete the `.fill` CSS rule.
